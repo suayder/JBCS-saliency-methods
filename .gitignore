@@ -7,3 +7,5 @@
 ./results
 ./attention_maps
 ./checkpoints
+*.mp4
+*.gif
