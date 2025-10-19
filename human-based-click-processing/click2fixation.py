@@ -79,7 +79,6 @@ def save_worker(queue: Queue, save_dir: str, num_threads: int):
         if buffer:
             executor.map(save_file, buffer)
 
-
 def filter_outliers(points):
     points = np.array(points)
     x_values = points[:, 0]
@@ -112,7 +111,6 @@ def gen_fixation(image_shape, points):
     return image
 
 def save_fixation(args):
-    
     video_names = PATHS.video_names() if args.all else [PATHS.video_name]
     for video_name in video_names:
         PATHS.set_video_name(PATHS, video_name)
