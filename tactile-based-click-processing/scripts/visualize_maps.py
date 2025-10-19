@@ -12,6 +12,8 @@ import os
 import random
 from argparse import ArgumentParser
 from PIL import Image
+from matplotlib import pyplot as plt
+import numpy as np
 
 class CustomInstance:
     def __init__(self, path):
@@ -19,10 +21,9 @@ class CustomInstance:
         self.map_path = os.path.join(path, 'maps')
         self.images = sorted([i for i in os.listdir(self.image_path) if i.endswith('.jpg')])
         self.maps = sorted([i for i in os.listdir(self.map_path) if i.endswith('.jpg')])
-        print(self.images[0:10])
-        print(self.maps[0:10])
 
-        # verificar se os números dos frames batem (alguem começa com 0 e alguem comeca com 1)
+
+        # TODO: verificar se os números dos frames batem (alguem começa com 0 e alguem comeca com 1)
 
     def get_pair_path(self, idx=None):
 
